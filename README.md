@@ -1,5 +1,5 @@
-# CPNR Risk Dashboard 📊
-https://cpnr-margin-dashboard.streamlit.app/
+# CPNR Risk Dashboard 📊 https://cpnr-margin-dashboard.streamlit.app/
+
 Risk Management Dashboard for Margin Lending (CPNR & P(call) Simulation). 
 Hệ thống phân tích và trực quan hóa rủi ro ký quỹ dựa trên mô hình định lượng **Markov Regime-Switching** và giả lập **Monte Carlo**.
 
