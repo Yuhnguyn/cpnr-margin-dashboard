@@ -1,0 +1,31 @@
+# Tệp tạm của MacOS
+.DS_Store
+
+# Tệp sinh ra của Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Môi trường ảo
+venv/
+env/
+.env
+.venv
+
+# Tệp cài đặt / biến môi trường cục bộ
+.env.local
+
+# Dữ liệu nội bộ sinh ra / Data (Tuỳ chọn: nếu file csv quá nặng >100MB thì nên bỏ qua)
+# giá lịch sử có thể nặng nếu tải nhiều năm
+# prices_brokerage.csv  
+
+# File kết quả có thể bỏ qua nếu muốn user tự chạy lệnh sinh ra trên máy họ
+# output/
+# figures/
+
+# Streamlit/VSCode cache
+.streamlit/
+.vscode/
+
+# Notebook kiểm thử
+.ipynb_checkpoints/
